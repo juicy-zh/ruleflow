@@ -1,4 +1,4 @@
-# RuleFlow: An Agentic System for Medical Insurance Policy Compilation Supporting Semantic Decomposition and Tool-grounded Code Generation
+# RuleFlow: A Knowledge-Enhanced and Specification-Guided Medical Insurance Rule Compilation System
 ## Demo Video
 https://youtu.be/c4ojk7F--n4
 
@@ -6,16 +6,14 @@ https://youtu.be/c4ojk7F--n4
 https://ruleflow.ecustnlplab.com/
 
 ## Framework
-<img width="755" height="425" alt="image" src="https://github.com/user-attachments/assets/2ceabd04-8b5c-4cb1-848c-b8dd60220c4f" />
+<img width="852" height="476" alt="framework" src="https://github.com/user-attachments/assets/fa56d1d2-7e83-4986-9786-53281de18356" />
 
 
 ## Screenshots
-<img width="2229" height="1203" alt="upload" src="https://github.com/user-attachments/assets/36246b89-7b09-4064-8357-1b5375d1cb49" />
-<img width="2229" height="1203" alt="upload2" src="https://github.com/user-attachments/assets/4a236d2d-813b-46ad-ad02-1bde340e8acb" />
-<img width="1912" height="928" alt="complication" src="https://github.com/user-attachments/assets/dbbbe066-b0b0-438f-ab9e-b62a44fc5fe3" />
-<img width="2229" height="882" alt="rule_list" src="https://github.com/user-attachments/assets/d4e8284c-02b2-4d5a-b95d-3bc2bd8ed302" />
-<img width="2229" height="1203" alt="create_task" src="https://github.com/user-attachments/assets/f15ca3f8-6f1b-4c04-b936-07a34f76d677" />
-<img width="2229" height="782" alt="task_result" src="https://github.com/user-attachments/assets/5a042c0f-b1f9-4a55-83e7-a182fa8c7fa8" />
-<img width="2229" height="1021" alt="result_detail" src="https://github.com/user-attachments/assets/59d7be38-0280-4328-a68e-175cf1a9a53a" />
-<img width="2229" height="1072" alt="inspection_map" src="https://github.com/user-attachments/assets/acbb650f-626d-4598-94d5-59461c96d6f9" />
-<img width="2229" height="1203" alt="Inspection Result Alignment" src="https://github.com/user-attachments/assets/efdbd50f-aca0-46bc-95b1-975348354398" />
+<img width="2229" height="1197" alt="rule discovery" src="https://github.com/user-attachments/assets/32ab05c6-411a-412a-a62a-5b364281e9ad" />
+<img width="2229" height="1197" alt="result" src="https://github.com/user-attachments/assets/2ee00f5f-d0e4-49d5-9ab1-34c24b9b0cd6" />
+<img width="2229" height="1197" alt="ir" src="https://github.com/user-attachments/assets/1120fa95-a658-4e92-be4e-2785c9b176a4" />
+<img width="2229" height="1197" alt="external" src="https://github.com/user-attachments/assets/fef216f7-ed89-4405-bf41-9d6ce25c4a5f" />
+<img width="2229" height="1197" alt="batch compile" src="https://github.com/user-attachments/assets/94569688-9820-4844-84c5-75d6fdf71bbf" />
+<img width="2229" height="1197" alt="task execution " src="https://github.com/user-attachments/assets/72dd7fce-57b6-4235-a6f9-cddd0b8a0769" />
+<img width="2229" height="1197" alt="single compile" src="https://github.com/user-attachments/assets/b7e80652-429e-4c3c-9d59-f9e1b57330e8" />
